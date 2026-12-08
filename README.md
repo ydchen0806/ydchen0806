@@ -27,5 +27,6 @@ Advised by **Feng Wu** and **Zhiwei Xiong** at USTC; previously co-supervised by
 - **X-Humanoid** · Dec 2025–Present — Core member, embodied world model team.
 - **Ubiquant** · May–Oct 2026 — Research intern, quantitative research and foundation models.
 - **Tencent IEG** · Aug–Dec 2025 — Qingyun intern, game world models and multimodal learning.
+- **PLA General Hospital (301 Hospital)** · Sept 2023–Feb 2024 — Research intern, Data Compression Group; medical image compression across imaging modalities with Prof. Qionghai Dai’s team.
 
 More publications, projects, and background on my [academic homepage](https://ydchen0806.github.io/).
